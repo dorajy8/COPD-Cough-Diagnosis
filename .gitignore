@@ -1,0 +1,9 @@
+# Dataset: too large for GitHub; load_data.py extracts the RAR into data/
+*.rar
+/data/
+/data.partial/
+
+# Python / Jupyter / macOS
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
